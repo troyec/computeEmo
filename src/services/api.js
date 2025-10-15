@@ -33,7 +33,7 @@ const API_CONFIG = {
     : import.meta.env.VITE_LLM_API_URL ||
       'http://za-aigc-platform.test.za.biz/v2/bots/b2024031517087101/s2025101410525533/execute',
   LLM_API_URL2: import.meta.env.DEV
-    ? '/api/lingxi2' // 开发环境使用代理
+    ? '/api/cuishou' // 开发环境使用代理
     : import.meta.env.VITE_LLM_API_URL2 ||
       'http://za-aigc-platform.test.za.biz/v2/bots/b2024031517087101/s2025101417219009/execute',
   LLM_ACCESS_KEY: import.meta.env.VITE_LLM_ACCESS_KEY || 'your-access-key',

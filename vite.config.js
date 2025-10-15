@@ -24,12 +24,12 @@ export default defineConfig({
           ),
       },
       // 代理灵犀平台API
-      '/api/lingxi2': {
+      '/api/cuishou': {
         target: 'http://za-aigc-platform.test.za.biz',
         changeOrigin: true,
         rewrite: (path) =>
           path.replace(
-            /^\/api\/lingxi2/,
+            /^\/api\/cuishou/,
             '/v2/bots/b2024031517087101/s2025101417219009/execute'
           ),
       },
